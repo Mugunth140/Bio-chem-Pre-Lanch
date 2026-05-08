@@ -1,46 +1,66 @@
-@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
-* {
-  -webkit-font-smoothing: antialiased;
+/* Modern CSS Reset */
+*, *::before, *::after {
   box-sizing: border-box;
 }
-html,
-body {
-  margin: 0px;
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
   height: 100%;
 }
-/* a blue color as a generic focus style */
-button:focus-visible {
-  outline: 2px solid #4a90e2 !important;
-  outline: -webkit-focus-ring-color auto 5px !important;
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
 }
+
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+input, button, textarea, select {
+  font: inherit;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
 a {
   text-decoration: none;
+  color: inherit;
 }
-/* @FONTWARNING[{"type": "restricted", "family": "HomepageBaukasten-Bold", "weight": "700", "style": "normal", "allowsCrossOrigin": true}] */
 
+button:focus-visible {
+  outline: 2px solid #009e46 !important;
+  outline-offset: 2px;
+}
+
+/* Fonts */
 @font-face {
   font-family: "HomepageBaukasten-Bold";
-  src: url("https://anima-uploads.s3.amazonaws.com/5ceda4367512bed86e59fd82/HomepageBaukasten-Bold.ttf")
-    format("truetype");
+  src: url("https://anima-uploads.s3.amazonaws.com/5ceda4367512bed86e59fd82/HomepageBaukasten-Bold.ttf") format("truetype");
+  font-display: swap;
 }
-/* @FONTWARNING[{"type": "restricted", "family": "Metropolis-Regular", "weight": "400", "style": "normal", "allowsCrossOrigin": true}] */
 
 @font-face {
   font-family: "Metropolis-Regular";
-  src: url("https://anima-uploads.s3.amazonaws.com/projects/63ad60f57bf9f04770915cde/fonts/metropolis-medium.otf")
-    format("opentype");
+  src: url("https://anima-uploads.s3.amazonaws.com/projects/63ad60f57bf9f04770915cde/fonts/metropolis-medium.otf") format("opentype");
+  font-display: swap;
 }
-/* @FONTWARNING[{"type": "restricted", "family": "Metropolis-Bold", "weight": "700", "style": "normal", "allowsCrossOrigin": true}] */
 
 @font-face {
   font-family: "Metropolis-Bold";
-  src: url("https://anima-uploads.s3.amazonaws.com/5c4a53d12252b500095f02a1/Metropolis-Bold.otf")
-    format("opentype");
+  src: url("https://anima-uploads.s3.amazonaws.com/5c4a53d12252b500095f02a1/Metropolis-Bold.otf") format("opentype");
+  font-display: swap;
 }
-/* @FONTWARNING[{"type": "restricted", "family": "Metropolis-SemiBold", "weight": "600", "style": "normal", "allowsCrossOrigin": true}] */
 
 @font-face {
   font-family: "Metropolis-SemiBold";
-  src: url("https://anima-uploads.s3.amazonaws.com/5c431787efde550009817c07/Metropolis-SemiBold.otf")
-    format("opentype");
+  src: url("https://anima-uploads.s3.amazonaws.com/5c431787efde550009817c07/Metropolis-SemiBold.otf") format("opentype");
+  font-display: swap;
 }
